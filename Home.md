@@ -1,1 +1,1 @@
-Welcome to the lazy-blocks-member_sample wiki!
+Добро пожаловать в справку по Lazy Blocks и Handlebars.
